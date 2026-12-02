@@ -9,6 +9,7 @@ Play the original NoomiClone bar physics game online for free! Master swing, arc
 ## Games Collection
 - **Crowd Titan - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/crowd-titan
 - **Destroy the Ragdoll Sandbox - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/destroy-the-ragdoll-sandbox
+- **Dummy Archers - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/dummy-archers
 - **Farting Flight - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/farting-flight
 - **Funny Wheels - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/funny-wheels
 - **Geo Dash - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/geo-dash
@@ -22,4 +23,5 @@ Play the original NoomiClone bar physics game online for free! Master swing, arc
 - **Steal An Egg - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/steal-an-egg
 - **Throw Food For Animals - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/throw-food-for-animals
 - **Wacky Flip - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/wacky-flip
+- **Wife Threw My Cards Away - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/wife-threw-my-cards-away
 - **Wobbly Delivery - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/wobbly-delivery
