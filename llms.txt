@@ -10,6 +10,7 @@ Play the original NoomiClone bar physics game online for free! Master swing, arc
 - **Crowd Titan - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/crowd-titan
 - **Destroy the Ragdoll Sandbox - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/destroy-the-ragdoll-sandbox
 - **Dummy Archers - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/dummy-archers
+- **Eggy Car - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/eggy-car
 - **Farting Flight - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/farting-flight
 - **Funny Wheels - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/funny-wheels
 - **Geo Dash - Play Free Online | NoomiCheems**: https://noomicheems.github.io/game/geo-dash
